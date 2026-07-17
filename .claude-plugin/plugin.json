@@ -1,14 +1,14 @@
 {
   "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
-  "name": "dewey-style",
+  "name": "declankify",
   "description": "Rewrite or review text against a banned AI-speak phrase list plus an eight-rule prose structure guide for flowing, conversational technical writing.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "author": {
     "name": "DeweyMarco",
     "url": "https://github.com/DeweyMarco"
   },
-  "homepage": "https://github.com/DeweyMarco/dewey-style",
-  "repository": "https://github.com/DeweyMarco/dewey-style",
+  "homepage": "https://github.com/DeweyMarco/declankify",
+  "repository": "https://github.com/DeweyMarco/declankify",
   "license": "MIT",
   "keywords": ["writing", "editing", "ai-detection", "humanize", "prose", "style"]
 }

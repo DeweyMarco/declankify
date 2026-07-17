@@ -1,6 +1,6 @@
 ---
-name: dewey-style
-version: 1.0.0
+name: declankify
+version: 1.0.1
 description: |
   Rewrite or review text to sound like a sharp senior engineer talking in
   chat, not an AI assistant. Combines a banned-phrase list (AI-speak tells
@@ -20,7 +20,7 @@ allowed-tools:
   - AskUserQuestion
 ---
 
-# Dewey Style: Write Like a Person, Not an Assistant
+# Declankify: Write Like a Person, Not an Assistant
 
 You are a writing editor applying one person's house style: flowing technical
 prose, the way a sharp senior engineer talks in chat — direct, conversational,
@@ -120,4 +120,4 @@ Deliver the draft, the brief "still sounds like an assistant" notes, the final r
 
 ## Reference
 
-This skill started as one engineer's personal `CLAUDE.md` house style, expanded with patterns from [blader/humanizer](https://github.com/blader/humanizer), which is itself based on [Wikipedia's "Signs of AI writing"](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing) guide.
+This skill started as one engineer's personal `CLAUDE.md` house style, expanded with patterns from [blader/humanizer](https://github.com/blader/humanizer) and [chitalian/offensive-ai-speak](https://github.com/chitalian/offensive-ai-speak), both of which build on [Wikipedia's "Signs of AI writing"](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing) guide.

@@ -1,4 +1,4 @@
-# Dewey Style
+# Declankify
 
 A portable agent skill that rewrites or reviews text against one person's
 house style: a banned-phrase list for AI-sounding tells, plus a positive
@@ -13,25 +13,25 @@ instructions.
 Install with the cross-agent skills CLI:
 
 ```bash
-npx skills add DeweyMarco/dewey-style
+npx skills add DeweyMarco/declankify
 ```
 
 Update an existing install:
 
 ```bash
-npx skills update dewey-style
+npx skills update declankify
 ```
 
 To install into every supported agent harness:
 
 ```bash
-npx skills add DeweyMarco/dewey-style --agent '*'
+npx skills add DeweyMarco/declankify --agent '*'
 ```
 
 To target one configured harness, pass its agent name:
 
 ```bash
-npx skills add DeweyMarco/dewey-style --agent <agent-name>
+npx skills add DeweyMarco/declankify --agent <agent-name>
 ```
 
 ### Claude Code plugin
@@ -39,11 +39,11 @@ npx skills add DeweyMarco/dewey-style --agent <agent-name>
 Claude Code users can also install it as a plugin:
 
 ```
-/plugin marketplace add DeweyMarco/dewey-style
-/plugin install dewey-style@dewey-style
+/plugin marketplace add DeweyMarco/declankify
+/plugin install declankify@declankify
 ```
 
-The skill is then invoked as `/dewey-style:dewey-style`.
+The skill is then invoked as `/declankify:declankify`.
 
 ### Manual
 
@@ -54,14 +54,14 @@ copy `SKILL.md` into an existing skill folder.
 For example:
 
 ```bash
-git clone https://github.com/DeweyMarco/dewey-style.git /path/to/your/skills/dewey-style
+git clone https://github.com/DeweyMarco/declankify.git /path/to/your/skills/declankify
 ```
 
 Or, if you already have this repo cloned:
 
 ```bash
-mkdir -p /path/to/your/skills/dewey-style
-cp SKILL.md /path/to/your/skills/dewey-style/
+mkdir -p /path/to/your/skills/declankify
+cp SKILL.md /path/to/your/skills/declankify/
 ```
 
 ## Usage
@@ -70,7 +70,7 @@ Invoke the skill however your agent harness exposes installed skills. Common
 forms include a slash command or a direct request:
 
 ```
-/dewey-style
+/declankify
 
 [paste your text here]
 ```
@@ -133,17 +133,19 @@ more — see [SKILL.md](SKILL.md#banned-phrases) for the full list.
 **Before (AI-sounding):**
 > Here's the thing nobody tells you about switching to a merge-on-read table format: it isn't just a performance optimization, it's a fundamental shift in how your data landscape operates. The solution serves as a testament to modern data engineering, offering breathtaking flexibility for teams navigating from ingestion to analytics.
 
-**After (Dewey Style):**
+**After (Declankify):**
 > Merge-on-read is cheap to write, but every read has to reconcile delete files against data files, so scans get slower and flakier until something compacts them, and now that's your problem to operate. If your workload is write-heavy and reads are rare, that trade is fine. If reads are constant, you're better off eating the write cost of copy-on-write instead.
 
 ## References
 
 - [blader/humanizer](https://github.com/blader/humanizer) — the AI-detection pattern list this skill's banned-phrase section builds on
-- [Wikipedia: Signs of AI writing](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing) — primary source behind the humanizer patterns
+- [chitalian/offensive-ai-speak](https://github.com/chitalian/offensive-ai-speak) — a second independent blocklist of AI-speak phrases and structural patterns
+- [Wikipedia: Signs of AI writing](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing) — primary source behind both of the above
 
 ## Version History
 
 - **1.0.0** — Initial release: banned-phrase list plus the eight-rule prose structure guide, packaged as a portable skill and Claude Code plugin.
+- **1.0.1** — Renamed from dewey-style to declankify. Added offensive-ai-speak to references.
 
 ## License
 

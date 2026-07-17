@@ -11,7 +11,7 @@ A portable agent skill implemented entirely as Markdown. The runtime artifact is
 - `SKILL.md` — the skill itself. YAML frontmatter (`name`, `version`, `description`, `compatibility`, `allowed-tools`) followed by the banned-phrase/pattern lists, the eight prose structure rules, and the process/output loop. **This is the source of truth.**
 - `README.md` — for humans: installation, usage, a summary of the patterns and rules, and a version history.
 - `.claude-plugin/plugin.json` — optional Claude Code plugin manifest.
-- `.claude-plugin/marketplace.json` — optional single-repo marketplace entry so `/plugin marketplace add DeweyMarco/dewey-style` works.
+- `.claude-plugin/marketplace.json` — optional single-repo marketplace entry so `/plugin marketplace add DeweyMarco/declankify` works.
 
 ## The maintenance contract
 
