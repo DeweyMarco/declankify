@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace-manifest.json",
+  "name": "dewey-style",
+  "owner": {
+    "name": "DeweyMarco",
+    "url": "https://github.com/DeweyMarco"
+  },
+  "description": "The dewey-style skill, installable as a Claude Code plugin.",
+  "plugins": [
+    {
+      "name": "dewey-style",
+      "source": "./",
+      "description": "Rewrite or review text against a banned AI-speak phrase list plus an eight-rule prose structure guide for flowing, conversational technical writing.",
+      "license": "MIT",
+      "keywords": ["writing", "editing", "ai-detection", "humanize", "prose", "style"]
+    }
+  ]
+}

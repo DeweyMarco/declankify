@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "dewey-style",
+  "description": "Rewrite or review text against a banned AI-speak phrase list plus an eight-rule prose structure guide for flowing, conversational technical writing.",
+  "version": "1.0.0",
+  "author": {
+    "name": "DeweyMarco",
+    "url": "https://github.com/DeweyMarco"
+  },
+  "homepage": "https://github.com/DeweyMarco/dewey-style",
+  "repository": "https://github.com/DeweyMarco/dewey-style",
+  "license": "MIT",
+  "keywords": ["writing", "editing", "ai-detection", "humanize", "prose", "style"]
+}
